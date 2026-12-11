@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://velvet-beauty-salon.vercel.app/sitemap.xml
+Sitemap: https://velvet-beauty-salon-uae.vercel.app/sitemap.xml

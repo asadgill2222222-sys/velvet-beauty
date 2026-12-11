@@ -23,7 +23,7 @@ Vercel uses `404.html` for missing pages.
 
 ## Vercel deployment
 
-Select the Other framework preset and the repository root. Leave the install and build commands empty and use `.` as the output directory. The site origin is https://velvet-beauty-salon.vercel.app/.
+Select the Other framework preset and the repository root. Leave the install and build commands empty and use `.` as the output directory. The site origin is https://velvet-beauty-salon-uae.vercel.app/.
 
 To change domains, run this command from the repository and redeploy.
 
