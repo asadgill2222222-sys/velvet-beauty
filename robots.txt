@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://velvet-beauty-salon.vercel.app/sitemap.xml
